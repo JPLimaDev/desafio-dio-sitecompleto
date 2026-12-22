@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180" role="img" aria-labelledby="t">
+  <title id="t">Ilustração de uma clínica de diagnóstico por imagem</title>
+  <!-- fundo -->
+  <rect width="320" height="180" rx="12" fill="#F5E4E5"/>
+  <circle cx="270" cy="38" r="22" fill="#F0F0F0"/>
+  <!-- chão -->
+  <rect x="0" y="150" width="320" height="30" fill="#F0F0F0"/>
+  <rect x="0" y="150" width="320" height="3" fill="#98262A" opacity="0.25"/>
+
+  <!-- prédio da clínica -->
+  <rect x="40" y="50" width="150" height="100" fill="#FFFFFF" stroke="#98262A" stroke-width="3"/>
+  <rect x="32" y="42" width="166" height="14" rx="3" fill="#98262A"/>
+  <!-- janelas -->
+  <g fill="#F0F0F0" stroke="#474747" stroke-width="1.5">
+    <rect x="55" y="68" width="26" height="22" rx="2"/>
+    <rect x="102" y="68" width="26" height="22" rx="2"/>
+    <rect x="149" y="68" width="26" height="22" rx="2"/>
+    <rect x="55" y="102" width="26" height="22" rx="2"/>
+    <rect x="149" y="102" width="26" height="22" rx="2"/>
+  </g>
+  <!-- porta -->
+  <rect x="100" y="104" width="30" height="46" rx="2" fill="#820000"/>
+  <circle cx="124" cy="128" r="2" fill="#F0F0F0"/>
+  <!-- cruz médica -->
+  <g transform="translate(115 18)">
+    <circle r="16" fill="#FFFFFF" stroke="#98262A" stroke-width="3"/>
+    <rect x="-4" y="-10" width="8" height="20" rx="1.5" fill="#98262A"/>
+    <rect x="-10" y="-4" width="20" height="8" rx="1.5" fill="#98262A"/>
+  </g>
+
+  <!-- tela de exame (diagnóstico por imagem) -->
+  <g transform="translate(212 72)">
+    <rect width="88" height="62" rx="6" fill="#474747"/>
+    <rect x="6" y="6" width="76" height="50" rx="3" fill="#2E2E2E"/>
+    <polyline points="10,34 24,34 30,22 37,46 44,18 51,40 56,34 78,34"
+              fill="none" stroke="#F5E4E5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <rect x="38" y="62" width="12" height="10" fill="#474747"/>
+    <rect x="28" y="72" width="32" height="5" rx="2" fill="#474747"/>
+  </g>
+</svg>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Diagnose</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!-- Aqui vai o seu menu -->
+            <ul>
+                <li><a href="pagina-principal.html">Página Principal</a></li><br>
+                <li><a href="sobre.html">Sobre a Clínica</a></li><br>
+                <li><a href="horario-atendimento.html">Horário de Atendimento</a></li><br>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <!-- Aqui vai o seu header -->
+                <img src="imgs/contato.svg" alt="Ilustração de telefone, envelope e balão de conversa representando os canais de contato" width="320" align="right" >
+                <h2>Contato</h2>
+            </div>
+
+            <div class="content">
+                <h2>Informações de contato</h2>
+                <p>
+                    Na <strong>Diagnose</strong>, acreditamos que um bom diagnóstico começa com um atendimento acolhedor. Nossa equipe está preparada para receber cada paciente com atenção, agilidade e respeito, desde o agendamento até a entrega dos resultados.
+                </p>
+                <p>
+                    Trabalhamos com horários amplos para facilitar a rotina de quem precisa realizar exames, e oferecemos atendimento a pacientes particulares e conveniados. Recomendamos o <mark>agendamento prévio</mark>, que garante mais conforto e menos tempo de espera.
+                </p>
+
+                <!-- DADOS FICTÍCIOS: substitua pelos dados reais antes de publicar -->
+                <h3>Fale conosco</h3>
+                <ul class="contatos">
+                    <li><strong>Telefone:</strong> <a href="tel:+558230000000">(82) 3000-0000</a></li>
+                    <li><strong>Celular:</strong> <a href="tel:+5582900000000">(82) 90000-0000</a></li>
+                    <li><strong>WhatsApp:</strong> <a href="https://wa.me/5582900000001" target="_blank" rel="noopener">(82) 90000-0001</a></li>
+                    <li><strong>E-mail:</strong> <a href="mailto:contato@exemplo.com.br">contato@exemplo.com.br</a></li>
+                </ul>
+
+                <h3>Endereço</h3>
+                <address>
+                    Rua Exemplo Fictício, 123 – Sala 45<br>
+                    Ponta Verde – Maceió/AL<br>
+                    CEP 57000-000
+                </address>
+
+                <div class="mapa">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3933.2118981735725!2d-35.71083362419103!3d-9.662927802109389!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x70145a7fcb00001%3A0x26fbd243f79534b7!2sDiagnose%20-%20Unidade%20Ponta%20Verde!5e0!3m2!1spt-BR!2sbr!4v1797968011867!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+
+                <h3>Envie sua mensagem</h3>
+                <form class="form-contato" action="#" method="post">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="telefone">Telefone / WhatsApp</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(82) 90000-0000">
+
+                    <label for="assunto">Assunto</label>
+                    <select id="assunto" name="assunto">
+                        <option value="agendamento">Agendamento</option>
+                        <option value="resultado">Resultado de exame</option>
+                        <option value="convenio">Convênios</option>
+                        <option value="outro">Outro</option>
+                    </select>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Não informe dados de saúde ou documentos pessoais por aqui." required></textarea>
+
+                    <label class="consentimento">
+                        <input type="checkbox" name="consentimento" required>
+                        Autorizo o uso dos meus dados apenas para retorno deste contato (LGPD).
+                    </label>
+
+                    <button type="submit">Enviar</button>
+                </form>
+
+                <h3>Antes do seu exame</h3>
+                <ul>
+                    <li>Chegue com 15 minutos de antecedência</li>
+                    <li>Traga documento com foto e a solicitação médica</li>
+                    <li>Verifique se o exame exige preparo específico (jejum, hidratação, etc.)</li>
+                    <li>Em caso de convênio, apresente a carteirinha atualizada</li>
+                </ul>
+
+                <h3>Tabela de preços</h3>
+                <p>
+                    Confira abaixo os valores de referência dos nossos principais exames para atendimento particular. Os valores podem sofrer alterações sem aviso prévio; em caso de dúvidas, entre em contato com nossa central.
+                </p>
+
+                <table border="1px">
+                    <thead>
+                        <th>Serviços</th>
+                        <th>Segunda a Sexta</th>
+                        <th>Sábados</th>
+                        <th>Feriados</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Clínica geral</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Psicologia</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 14h</td>
+                        </tr>
+                        <tr>
+                            <td>Pediatria</td>
+                            <td>08h - 19h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td>Oftalmologia</td>
+                            <td>08h - 14h</td>
+                            <td>08h - 18h</td>
+                            <td>-</td>
+                        </tr>
+                        
+                        
+                    </tbody>
+                    <tfoot>
+
+                    </tfoot>
+                </table>
+
+                <blockquote>
+                    <p>
+                        <em>Cuidar da sua saúde é o nosso compromisso.</em> Conte com a Diagnose para resultados precisos e um atendimento humanizado.
+                    </p>
+                </blockquote>
+            </div>
+    
+            <div class="footer">
+                <h3>Endereços</h3>
+                <p><address>Ponta Verde (Rua Eng. Mário de Gusmão) e Harmony Medical Center (Jatiúca)</address></p>
+               <footer>© 2026 Diagnose – Diagnóstico por Imagem. </footer>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
